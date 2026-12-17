@@ -1,0 +1,39 @@
+system:
+  webAdmin: enabled
+  staticDir: /var/www
+  buffer: 1024
+isp:
+  sensorConfig: /etc/sensor/gc2033.conf
+  memMode: 0
+image:
+  mirror: false
+  flip: false
+  rotate: 0
+video0:
+  enabled: true
+  size: 1280x720
+  fps: 30
+  bitrate: 2048
+  codec: h264
+  rcMode: cbr
+  gopSize: 1.0
+video1:
+  enabled: true
+  size: 640x360
+  fps: 25
+  bitrate: 512
+  codec: h264
+jpeg:
+  enabled: true
+  size: 640x360
+  qfactor: 60
+  fps: 15
+rtsp:
+  enabled: true
+  port: 554
+hls:
+  enabled: false
+webrtc:
+  enabled: true
+audio:
+  enabled: false

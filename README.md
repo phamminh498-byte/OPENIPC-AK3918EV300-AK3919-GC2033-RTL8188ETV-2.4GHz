@@ -2,6 +2,8 @@
 
 Chuyển đổi camera drone 5GHz (`LW-1281`, chip **Anyka AK3919 / AK3918EV300**, cảm biến **GalaxyCore GC2033** 1-lane MIPI) sang **Wi-Fi 2.4GHz (`RTL8188ETV`)** chạy **OpenIPC Linux 4.4.302 + Majestic Lite (H.264 phần cứng 720p/1080p 30 FPS)**, tự phát Wi-Fi AP độc lập và hỗ trợ ghép **bộ lặp tầm xa DJI Phantom 3 (`AR9342`)**.
 
+> 📺 **Kênh YouTube hướng dẫn & chia sẻ dự án RC / FPV:** [MiniCraftLabRC](https://www.youtube.com/@MiniCraftLabRC)
+
 ---
 
 ## Tính năng đã hoàn thiện
